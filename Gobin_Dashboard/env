@@ -1,0 +1,6 @@
+# ===== REQUIRED: set these to your own DBs =====
+PG_URI=postgresql+psycopg2://postgres:ch20050907@localhost:5432/smart_campus_transport
+PG_SCHEMA=public  
+
+MONGO_URI=mongodb://localhost:27017
+MONGO_DB=smart_campus_transport_nosql
